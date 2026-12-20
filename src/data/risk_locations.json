@@ -1,0 +1,4702 @@
+[
+  {
+    "location_id": "NG022",
+    "location_name": "South Four Way 22",
+    "zone": "South",
+    "ward": "SOU-08",
+    "latitude": 21.136401,
+    "longitude": 79.091557,
+    "risk_score": 35.89,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 67.015,
+      "accidents": 46.166666666666664,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 20.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 16.75,
+      "accidents": 11.54,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.6,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 16.75
+      },
+      {
+        "factor": "accident history",
+        "score": 11.54
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 80.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG082",
+    "location_name": "Central T Junction 82",
+    "zone": "Central",
+    "ward": "CEN-12",
+    "latitude": 21.163551,
+    "longitude": 79.113321,
+    "risk_score": 34.48,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 77.92999999999999,
+      "accidents": 29.619999999999997,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 20.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 19.48,
+      "accidents": 7.4,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.6,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 19.48
+      },
+      {
+        "factor": "accident history",
+        "score": 7.4
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 80.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG032",
+    "location_name": "Central Roundabout 32",
+    "zone": "Central",
+    "ward": "CEN-04",
+    "latitude": 21.138667,
+    "longitude": 79.067472,
+    "risk_score": 32.38,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 71.69999999999999,
+      "accidents": 33.86,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 66.7,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 17.92,
+      "accidents": 8.46,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 2.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 17.92
+      },
+      {
+        "factor": "accident history",
+        "score": 8.46
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 33.3,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG054",
+    "location_name": "MIDC Belt Merge Ramp 54",
+    "zone": "MIDC Belt",
+    "ward": "MID-12",
+    "latitude": 21.087698,
+    "longitude": 79.151201,
+    "risk_score": 29.6,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 73.60499999999999,
+      "accidents": 28.78,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 18.4,
+      "accidents": 7.2,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 18.4
+      },
+      {
+        "factor": "accident history",
+        "score": 7.2
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 133.3,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG023",
+    "location_name": "East Signalized 23",
+    "zone": "East",
+    "ward": "EAS-09",
+    "latitude": 21.12766,
+    "longitude": 79.125953,
+    "risk_score": 29.36,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 79.28,
+      "accidents": 26.159999999999997,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 19.82,
+      "accidents": 6.54,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 19.82
+      },
+      {
+        "factor": "accident history",
+        "score": 6.54
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG097",
+    "location_name": "South Pedestrian Crossing 97",
+    "zone": "South",
+    "ward": "SOU-13",
+    "latitude": 21.108978,
+    "longitude": 79.071348,
+    "risk_score": 28.55,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 65.91,
+      "accidents": 32.3,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 16.48,
+      "accidents": 8.07,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 16.48
+      },
+      {
+        "factor": "accident history",
+        "score": 8.07
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG040",
+    "location_name": "South T Junction 40",
+    "zone": "South",
+    "ward": "SOU-12",
+    "latitude": 21.121994,
+    "longitude": 79.082195,
+    "risk_score": 27.72,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 37.575,
+      "accidents": 36.526666666666664,
+      "incidents": 20.0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 40.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 9.39,
+      "accidents": 9.13,
+      "incidents": 4.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.2,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 9.39
+      },
+      {
+        "factor": "accident history",
+        "score": 9.13
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 60.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG058",
+    "location_name": "Airport Belt Merge Ramp 58",
+    "zone": "Airport Belt",
+    "ward": "AIR-02",
+    "latitude": 21.101029,
+    "longitude": 79.051887,
+    "risk_score": 27.19,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 65.295,
+      "accidents": 27.46,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 16.32,
+      "accidents": 6.87,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 16.32
+      },
+      {
+        "factor": "accident history",
+        "score": 6.87
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG072",
+    "location_name": "MIDC Belt Roundabout 72",
+    "zone": "MIDC Belt",
+    "ward": "MID-02",
+    "latitude": 21.102259,
+    "longitude": 79.139108,
+    "risk_score": 25.99,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 34.08,
+      "accidents": 35.86666666666666,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 8.52,
+      "accidents": 8.97,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 8.97
+      },
+      {
+        "factor": "high congestion",
+        "score": 8.52
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG038",
+    "location_name": "North T Junction 38",
+    "zone": "North",
+    "ward": "NOR-10",
+    "latitude": 21.183387,
+    "longitude": 79.110194,
+    "risk_score": 25.98,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 58.71,
+      "accidents": 27.22,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 14.68,
+      "accidents": 6.8,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 14.68
+      },
+      {
+        "factor": "accident history",
+        "score": 6.8
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG091",
+    "location_name": "North Merge Ramp 91",
+    "zone": "North",
+    "ward": "NOR-07",
+    "latitude": 21.190116,
+    "longitude": 79.117109,
+    "risk_score": 25.91,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 56.435,
+      "accidents": 31.22,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 14.11,
+      "accidents": 7.8,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 14.11
+      },
+      {
+        "factor": "accident history",
+        "score": 7.8
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG051",
+    "location_name": "MIDC Belt Pedestrian Crossing 51",
+    "zone": "MIDC Belt",
+    "ward": "MID-09",
+    "latitude": 21.109794,
+    "longitude": 79.118578,
+    "risk_score": 25.74,
+    "risk_level": "MODERATE",
+    "risk_factors": {
+      "congestion": 30.375,
+      "accidents": 39.806666666666665,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 40.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.59,
+      "accidents": 9.95,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.2,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 9.95
+      },
+      {
+        "factor": "high congestion",
+        "score": 7.59
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 60.0,
+    "recommendation": "MONITOR",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG044",
+    "location_name": "Central Signalized 44",
+    "zone": "Central",
+    "ward": "CEN-02",
+    "latitude": 21.130866,
+    "longitude": 79.075757,
+    "risk_score": 24.78,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 60.535,
+      "accidents": 26.619999999999997,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 15.13,
+      "accidents": 6.65,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 15.13
+      },
+      {
+        "factor": "accident history",
+        "score": 6.65
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG070",
+    "location_name": "West Pedestrian Crossing 70",
+    "zone": "West",
+    "ward": "WES-14",
+    "latitude": 21.149568,
+    "longitude": 79.065212,
+    "risk_score": 24.64,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 30.815000000000005,
+      "accidents": 39.74666666666666,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.7,
+      "accidents": 9.94,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 9.94
+      },
+      {
+        "factor": "high congestion",
+        "score": 7.7
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG021",
+    "location_name": "Ring Road Merge Ramp 21",
+    "zone": "Ring Road",
+    "ward": "RIN-07",
+    "latitude": 21.133952,
+    "longitude": 79.145593,
+    "risk_score": 24.63,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 56.7,
+      "accidents": 25.78,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 14.18,
+      "accidents": 6.45,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 14.18
+      },
+      {
+        "factor": "accident history",
+        "score": 6.45
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG073",
+    "location_name": "Northeast T Junction 73",
+    "zone": "Northeast",
+    "ward": "NOR-03",
+    "latitude": 21.155804,
+    "longitude": 79.124392,
+    "risk_score": 24.27,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 48.815,
+      "accidents": 22.259999999999998,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 12.2,
+      "accidents": 5.57,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 12.2
+      },
+      {
+        "factor": "accident history",
+        "score": 5.57
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG083",
+    "location_name": "Ring Road T Junction 83",
+    "zone": "Ring Road",
+    "ward": "RIN-13",
+    "latitude": 21.138007,
+    "longitude": 79.150842,
+    "risk_score": 23.88,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 49.33,
+      "accidents": 26.2,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 66.7,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 12.33,
+      "accidents": 6.55,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 2.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 12.33
+      },
+      {
+        "factor": "accident history",
+        "score": 6.55
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 33.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG024",
+    "location_name": "MIDC Belt Merge Ramp 24",
+    "zone": "MIDC Belt",
+    "ward": "MID-10",
+    "latitude": 21.121635,
+    "longitude": 79.148425,
+    "risk_score": 23.76,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 43.415,
+      "accidents": 20.64,
+      "incidents": 0,
+      "violations": 40.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 25.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 10.85,
+      "accidents": 5.16,
+      "incidents": 0.0,
+      "violations": 4.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.75,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 10.85
+      },
+      {
+        "factor": "accident history",
+        "score": 5.16
+      },
+      {
+        "factor": "traffic violations",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 75.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG029",
+    "location_name": "Airport Belt Signalized 29",
+    "zone": "Airport Belt",
+    "ward": "AIR-01",
+    "latitude": 21.096115,
+    "longitude": 79.037021,
+    "risk_score": 23.61,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 27.75,
+      "accidents": 35.68666666666667,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 25.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.94,
+      "accidents": 8.92,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.75,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 8.92
+      },
+      {
+        "factor": "high congestion",
+        "score": 6.94
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 75.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG011",
+    "location_name": "Central T Junction 11",
+    "zone": "Central",
+    "ward": "CEN-11",
+    "latitude": 21.164229,
+    "longitude": 79.090765,
+    "risk_score": 23.19,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 56.9,
+      "accidents": 23.880000000000003,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 14.22,
+      "accidents": 5.97,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 14.22
+      },
+      {
+        "factor": "accident history",
+        "score": 5.97
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 133.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG060",
+    "location_name": "Ring Road Signalized 60",
+    "zone": "Ring Road",
+    "ward": "RIN-04",
+    "latitude": 21.142421,
+    "longitude": 79.167428,
+    "risk_score": 23.09,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 14.62,
+      "accidents": 34.54666666666667,
+      "incidents": 20.0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 60.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.65,
+      "accidents": 8.64,
+      "incidents": 4.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.8,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 8.64
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.65
+      }
+    ],
+    "police_coverage_pct": 40.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG052",
+    "location_name": "Ring Road Signalized 52",
+    "zone": "Ring Road",
+    "ward": "RIN-10",
+    "latitude": 21.152574,
+    "longitude": 79.148362,
+    "risk_score": 23.03,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 28.564999999999998,
+      "accidents": 35.56666666666666,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.14,
+      "accidents": 8.89,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 8.89
+      },
+      {
+        "factor": "high congestion",
+        "score": 7.14
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG074",
+    "location_name": "South Pedestrian Crossing 74",
+    "zone": "South",
+    "ward": "SOU-04",
+    "latitude": 21.122031,
+    "longitude": 79.081336,
+    "risk_score": 22.76,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 25.544999999999995,
+      "accidents": 35.08666666666666,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 20.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.39,
+      "accidents": 8.77,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.6,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 8.77
+      },
+      {
+        "factor": "high congestion",
+        "score": 6.39
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 80.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG030",
+    "location_name": "Airport Belt Pedestrian Crossing 30",
+    "zone": "Airport Belt",
+    "ward": "AIR-02",
+    "latitude": 21.084344,
+    "longitude": 79.054285,
+    "risk_score": 22.42,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 14.675,
+      "accidents": 34.18666666666667,
+      "incidents": 20.0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 40.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.67,
+      "accidents": 8.55,
+      "incidents": 4.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.2,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 8.55
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.67
+      }
+    ],
+    "police_coverage_pct": 60.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG043",
+    "location_name": "MIDC Belt Merge Ramp 43",
+    "zone": "MIDC Belt",
+    "ward": "MID-01",
+    "latitude": 21.091398,
+    "longitude": 79.149396,
+    "risk_score": 20.65,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 38.254999999999995,
+      "accidents": 24.340000000000003,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 66.7,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 9.56,
+      "accidents": 6.09,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 2.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 9.56
+      },
+      {
+        "factor": "accident history",
+        "score": 6.09
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 33.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG077",
+    "location_name": "Airport Belt Signalized 77",
+    "zone": "Airport Belt",
+    "ward": "AIR-07",
+    "latitude": 21.07899,
+    "longitude": 79.05557,
+    "risk_score": 20.32,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 40.7,
+      "accidents": 20.58,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 10.18,
+      "accidents": 5.14,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 10.18
+      },
+      {
+        "factor": "accident history",
+        "score": 5.14
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG066",
+    "location_name": "Central Roundabout 66",
+    "zone": "Central",
+    "ward": "CEN-10",
+    "latitude": 21.148407,
+    "longitude": 79.085371,
+    "risk_score": 20.28,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 33.41,
+      "accidents": 23.740000000000002,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 8.35,
+      "accidents": 5.93,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 8.35
+      },
+      {
+        "factor": "accident history",
+        "score": 5.93
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG064",
+    "location_name": "Northwest Signalized 64",
+    "zone": "Northwest",
+    "ward": "NOR-08",
+    "latitude": 21.160731,
+    "longitude": 79.043559,
+    "risk_score": 20.18,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.605,
+      "accidents": 34.126666666666665,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.65,
+      "accidents": 8.53,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 8.53
+      },
+      {
+        "factor": "high congestion",
+        "score": 4.65
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG025",
+    "location_name": "Central T Junction 25",
+    "zone": "Central",
+    "ward": "CEN-11",
+    "latitude": 21.146664,
+    "longitude": 79.093994,
+    "risk_score": 19.79,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 38.955,
+      "accidents": 24.22,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 9.74,
+      "accidents": 6.05,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 9.74
+      },
+      {
+        "factor": "accident history",
+        "score": 6.05
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG047",
+    "location_name": "Ring Road Signalized 47",
+    "zone": "Ring Road",
+    "ward": "RIN-05",
+    "latitude": 21.110579,
+    "longitude": 79.132865,
+    "risk_score": 18.98,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 32.36,
+      "accidents": 23.56,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 8.09,
+      "accidents": 5.89,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 8.09
+      },
+      {
+        "factor": "accident history",
+        "score": 5.89
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG078",
+    "location_name": "MIDC Belt Four Way 78",
+    "zone": "MIDC Belt",
+    "ward": "MID-08",
+    "latitude": 21.068333,
+    "longitude": 79.14486,
+    "risk_score": 18.82,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 42.71,
+      "accidents": 20.58,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 10.68,
+      "accidents": 5.14,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 10.68
+      },
+      {
+        "factor": "accident history",
+        "score": 5.14
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG001",
+    "location_name": "Northwest Pedestrian Crossing 01",
+    "zone": "Northwest",
+    "ward": "NOR-01",
+    "latitude": 21.144892,
+    "longitude": 79.030534,
+    "risk_score": 18.47,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 37.61,
+      "accidents": 20.28,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 9.4,
+      "accidents": 5.07,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 9.4
+      },
+      {
+        "factor": "accident history",
+        "score": 5.07
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG071",
+    "location_name": "North T Junction 71",
+    "zone": "North",
+    "ward": "NOR-01",
+    "latitude": 21.170517,
+    "longitude": 79.086812,
+    "risk_score": 17.95,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 30.589999999999996,
+      "accidents": 23.2,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.65,
+      "accidents": 5.8,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.65
+      },
+      {
+        "factor": "accident history",
+        "score": 5.8
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG079",
+    "location_name": "Ring Road Four Way 79",
+    "zone": "Ring Road",
+    "ward": "RIN-09",
+    "latitude": 21.135296,
+    "longitude": 79.173436,
+    "risk_score": 17.84,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 15.469999999999999,
+      "accidents": 17.46,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 20.0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.87,
+      "accidents": 4.37,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 1.6,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.37
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.87
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG027",
+    "location_name": "Airport Belt Four Way 27",
+    "zone": "Airport Belt",
+    "ward": "AIR-13",
+    "latitude": 21.110577,
+    "longitude": 79.04639,
+    "risk_score": 17.8,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 31.625,
+      "accidents": 19.56,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.91,
+      "accidents": 4.89,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.91
+      },
+      {
+        "factor": "accident history",
+        "score": 4.89
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG019",
+    "location_name": "Central T Junction 19",
+    "zone": "Central",
+    "ward": "CEN-05",
+    "latitude": 21.170918,
+    "longitude": 79.110227,
+    "risk_score": 17.38,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 26.520000000000003,
+      "accidents": 19.02,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 66.7,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.63,
+      "accidents": 4.75,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 2.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.63
+      },
+      {
+        "factor": "accident history",
+        "score": 4.75
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 33.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG095",
+    "location_name": "West Four Way 95",
+    "zone": "West",
+    "ward": "WES-11",
+    "latitude": 21.121565,
+    "longitude": 79.032478,
+    "risk_score": 17.34,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 33.37,
+      "accidents": 19.98,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 8.34,
+      "accidents": 5.0,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 8.34
+      },
+      {
+        "factor": "accident history",
+        "score": 5.0
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG004",
+    "location_name": "West Roundabout 04",
+    "zone": "West",
+    "ward": "WES-04",
+    "latitude": 21.138197,
+    "longitude": 79.057624,
+    "risk_score": 17.33,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 28.845,
+      "accidents": 18.060000000000002,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 20.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.21,
+      "accidents": 4.52,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.6,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.21
+      },
+      {
+        "factor": "accident history",
+        "score": 4.52
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 80.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG085",
+    "location_name": "MIDC Belt Four Way 85",
+    "zone": "MIDC Belt",
+    "ward": "MID-01",
+    "latitude": 21.077337,
+    "longitude": 79.140005,
+    "risk_score": 17.17,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 32.699999999999996,
+      "accidents": 23.98,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 8.17,
+      "accidents": 6.0,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 8.17
+      },
+      {
+        "factor": "accident history",
+        "score": 6.0
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG009",
+    "location_name": "Ring Road Roundabout 09",
+    "zone": "Ring Road",
+    "ward": "RIN-09",
+    "latitude": 21.155942,
+    "longitude": 79.139301,
+    "risk_score": 17.13,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 32.769999999999996,
+      "accidents": 19.740000000000002,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 8.19,
+      "accidents": 4.94,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 8.19
+      },
+      {
+        "factor": "accident history",
+        "score": 4.94
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG002",
+    "location_name": "East T Junction 02",
+    "zone": "East",
+    "ward": "EAS-02",
+    "latitude": 21.133857,
+    "longitude": 79.109917,
+    "risk_score": 16.97,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 31.174999999999997,
+      "accidents": 18.72,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.79,
+      "accidents": 4.68,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.79
+      },
+      {
+        "factor": "accident history",
+        "score": 4.68
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG057",
+    "location_name": "South Merge Ramp 57",
+    "zone": "South",
+    "ward": "SOU-01",
+    "latitude": 21.109873,
+    "longitude": 79.09122,
+    "risk_score": 16.94,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 29.99,
+      "accidents": 19.740000000000002,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.5,
+      "accidents": 4.94,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.5
+      },
+      {
+        "factor": "accident history",
+        "score": 4.94
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG092",
+    "location_name": "West Pedestrian Crossing 92",
+    "zone": "West",
+    "ward": "WES-08",
+    "latitude": 21.13313,
+    "longitude": 79.049376,
+    "risk_score": 16.85,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 31.845,
+      "accidents": 19.56,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.96,
+      "accidents": 4.89,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.96
+      },
+      {
+        "factor": "accident history",
+        "score": 4.89
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG034",
+    "location_name": "North Merge Ramp 34",
+    "zone": "North",
+    "ward": "NOR-06",
+    "latitude": 21.157678,
+    "longitude": 79.109941,
+    "risk_score": 16.67,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 27.96,
+      "accidents": 18.72,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.99,
+      "accidents": 4.68,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.99
+      },
+      {
+        "factor": "accident history",
+        "score": 4.68
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 133.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG014",
+    "location_name": "Northwest Merge Ramp 14",
+    "zone": "Northwest",
+    "ward": "NOR-14",
+    "latitude": 21.166657,
+    "longitude": 79.065124,
+    "risk_score": 16.57,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 30.585,
+      "accidents": 23.68,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.65,
+      "accidents": 5.92,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.65
+      },
+      {
+        "factor": "accident history",
+        "score": 5.92
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG075",
+    "location_name": "South Four Way 75",
+    "zone": "South",
+    "ward": "SOU-05",
+    "latitude": 21.113334,
+    "longitude": 79.097224,
+    "risk_score": 16.51,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 22.845,
+      "accidents": 18.419999999999998,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 40.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 5.71,
+      "accidents": 4.6,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.2,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 5.71
+      },
+      {
+        "factor": "accident history",
+        "score": 4.6
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 60.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG026",
+    "location_name": "Northwest Four Way 26",
+    "zone": "Northwest",
+    "ward": "NOR-12",
+    "latitude": 21.169965,
+    "longitude": 79.061359,
+    "risk_score": 16.36,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 19.11,
+      "accidents": 13.52,
+      "incidents": 20.0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 40.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.78,
+      "accidents": 3.38,
+      "incidents": 4.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.2,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.78
+      },
+      {
+        "factor": "incident activity",
+        "score": 4.0
+      },
+      {
+        "factor": "accident history",
+        "score": 3.38
+      }
+    ],
+    "police_coverage_pct": 60.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG100",
+    "location_name": "Central Pedestrian Crossing 100",
+    "zone": "Central",
+    "ward": "CEN-02",
+    "latitude": 21.163619,
+    "longitude": 79.073384,
+    "risk_score": 16.29,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 22.735,
+      "accidents": 22.419999999999998,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 5.68,
+      "accidents": 5.61,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 5.68
+      },
+      {
+        "factor": "accident history",
+        "score": 5.61
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG008",
+    "location_name": "East T Junction 08",
+    "zone": "East",
+    "ward": "EAS-08",
+    "latitude": 21.139896,
+    "longitude": 79.100501,
+    "risk_score": 16.28,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 25.545,
+      "accidents": 19.56,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.39,
+      "accidents": 4.89,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.39
+      },
+      {
+        "factor": "accident history",
+        "score": 4.89
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG045",
+    "location_name": "Northeast Merge Ramp 45",
+    "zone": "Northeast",
+    "ward": "NOR-03",
+    "latitude": 21.148422,
+    "longitude": 79.131248,
+    "risk_score": 16.24,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 30.14,
+      "accidents": 18.78,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.54,
+      "accidents": 4.7,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.54
+      },
+      {
+        "factor": "accident history",
+        "score": 4.7
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG069",
+    "location_name": "Airport Belt Merge Ramp 69",
+    "zone": "Airport Belt",
+    "ward": "AIR-13",
+    "latitude": 21.094373,
+    "longitude": 79.061917,
+    "risk_score": 16.18,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.584999999999997,
+      "accidents": 18.119999999999997,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 66.7,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.65,
+      "accidents": 4.53,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 2.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.65
+      },
+      {
+        "factor": "accident history",
+        "score": 4.53
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 33.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG050",
+    "location_name": "Central Merge Ramp 50",
+    "zone": "Central",
+    "ward": "CEN-08",
+    "latitude": 21.162152,
+    "longitude": 79.073632,
+    "risk_score": 16.16,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 29.55,
+      "accidents": 19.08,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.39,
+      "accidents": 4.77,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.39
+      },
+      {
+        "factor": "accident history",
+        "score": 4.77
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG007",
+    "location_name": "Northwest Signalized 07",
+    "zone": "Northwest",
+    "ward": "NOR-07",
+    "latitude": 21.195166,
+    "longitude": 79.052202,
+    "risk_score": 15.94,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 28.615000000000002,
+      "accidents": 19.14,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.15,
+      "accidents": 4.79,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.15
+      },
+      {
+        "factor": "accident history",
+        "score": 4.79
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG094",
+    "location_name": "West Signalized 94",
+    "zone": "West",
+    "ward": "WES-10",
+    "latitude": 21.124231,
+    "longitude": 79.047981,
+    "risk_score": 15.94,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 28.549999999999997,
+      "accidents": 19.2,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.14,
+      "accidents": 4.8,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.14
+      },
+      {
+        "factor": "accident history",
+        "score": 4.8
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG031",
+    "location_name": "South Pedestrian Crossing 31",
+    "zone": "South",
+    "ward": "SOU-03",
+    "latitude": 21.092797,
+    "longitude": 79.073904,
+    "risk_score": 15.88,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 26.215000000000003,
+      "accidents": 19.32,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.55,
+      "accidents": 4.83,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.55
+      },
+      {
+        "factor": "accident history",
+        "score": 4.83
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG099",
+    "location_name": "Airport Belt Signalized 99",
+    "zone": "Airport Belt",
+    "ward": "AIR-01",
+    "latitude": 21.097184,
+    "longitude": 79.065382,
+    "risk_score": 15.74,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 27.974999999999994,
+      "accidents": 19.02,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.99,
+      "accidents": 4.75,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.99
+      },
+      {
+        "factor": "accident history",
+        "score": 4.75
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG093",
+    "location_name": "Northwest Pedestrian Crossing 93",
+    "zone": "Northwest",
+    "ward": "NOR-09",
+    "latitude": 21.164424,
+    "longitude": 79.032559,
+    "risk_score": 15.68,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 28.02,
+      "accidents": 18.72,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.0,
+      "accidents": 4.68,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.0
+      },
+      {
+        "factor": "accident history",
+        "score": 4.68
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG012",
+    "location_name": "East Signalized 12",
+    "zone": "East",
+    "ward": "EAS-12",
+    "latitude": 21.131063,
+    "longitude": 79.124007,
+    "risk_score": 15.48,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 26.714999999999996,
+      "accidents": 19.2,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.68,
+      "accidents": 4.8,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.68
+      },
+      {
+        "factor": "accident history",
+        "score": 4.8
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG017",
+    "location_name": "Northwest Pedestrian Crossing 17",
+    "zone": "Northwest",
+    "ward": "NOR-03",
+    "latitude": 21.164299,
+    "longitude": 79.070602,
+    "risk_score": 15.31,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 29.795,
+      "accidents": 19.439999999999998,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.45,
+      "accidents": 4.86,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.45
+      },
+      {
+        "factor": "accident history",
+        "score": 4.86
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG088",
+    "location_name": "West Pedestrian Crossing 88",
+    "zone": "West",
+    "ward": "WES-04",
+    "latitude": 21.147556,
+    "longitude": 79.080857,
+    "risk_score": 15.23,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 26.05,
+      "accidents": 18.9,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.51,
+      "accidents": 4.72,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.51
+      },
+      {
+        "factor": "accident history",
+        "score": 4.72
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG059",
+    "location_name": "East Roundabout 59",
+    "zone": "East",
+    "ward": "EAS-03",
+    "latitude": 21.128366,
+    "longitude": 79.121269,
+    "risk_score": 15.16,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.475,
+      "accidents": 18.18,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 66.7,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.62,
+      "accidents": 4.54,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 2.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.62
+      },
+      {
+        "factor": "accident history",
+        "score": 4.54
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 33.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG055",
+    "location_name": "North Four Way 55",
+    "zone": "North",
+    "ward": "NOR-13",
+    "latitude": 21.16939,
+    "longitude": 79.088904,
+    "risk_score": 14.75,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 28.295,
+      "accidents": 18.72,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 7.07,
+      "accidents": 4.68,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 7.07
+      },
+      {
+        "factor": "accident history",
+        "score": 4.68
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 133.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG098",
+    "location_name": "Northeast Merge Ramp 98",
+    "zone": "Northeast",
+    "ward": "NOR-14",
+    "latitude": 21.146598,
+    "longitude": 79.121532,
+    "risk_score": 14.68,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 26.319999999999997,
+      "accidents": 14.419999999999998,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.58,
+      "accidents": 3.6,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.58
+      },
+      {
+        "factor": "accident history",
+        "score": 3.6
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG037",
+    "location_name": "Airport Belt Four Way 37",
+    "zone": "Airport Belt",
+    "ward": "AIR-09",
+    "latitude": 21.095477,
+    "longitude": 79.076865,
+    "risk_score": 14.63,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 20.345,
+      "accidents": 18.18,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 5.09,
+      "accidents": 4.54,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 5.09
+      },
+      {
+        "factor": "accident history",
+        "score": 4.54
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG096",
+    "location_name": "Northeast T Junction 96",
+    "zone": "Northeast",
+    "ward": "NOR-12",
+    "latitude": 21.169072,
+    "longitude": 79.124339,
+    "risk_score": 14.51,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 17.634999999999998,
+      "accidents": 18.419999999999998,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.41,
+      "accidents": 4.6,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.6
+      },
+      {
+        "factor": "high congestion",
+        "score": 4.41
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG003",
+    "location_name": "Northwest Signalized 03",
+    "zone": "Northwest",
+    "ward": "NOR-03",
+    "latitude": 21.159243,
+    "longitude": 79.022777,
+    "risk_score": 14.22,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 20.654999999999998,
+      "accidents": 18.240000000000002,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 5.16,
+      "accidents": 4.56,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 5.16
+      },
+      {
+        "factor": "accident history",
+        "score": 4.56
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG076",
+    "location_name": "Northwest T Junction 76",
+    "zone": "Northwest",
+    "ward": "NOR-06",
+    "latitude": 21.158206,
+    "longitude": 79.07275,
+    "risk_score": 14.13,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 25.554999999999996,
+      "accidents": 18.96,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.39,
+      "accidents": 4.74,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.39
+      },
+      {
+        "factor": "accident history",
+        "score": 4.74
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 150.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG005",
+    "location_name": "South Signalized 05",
+    "zone": "South",
+    "ward": "SOU-05",
+    "latitude": 21.123592,
+    "longitude": 79.083706,
+    "risk_score": 14.12,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 15.099999999999998,
+      "accidents": 17.4,
+      "incidents": 0,
+      "violations": 20.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.77,
+      "accidents": 4.35,
+      "incidents": 0.0,
+      "violations": 2.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.35
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.77
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG036",
+    "location_name": "East Roundabout 36",
+    "zone": "East",
+    "ward": "EAS-08",
+    "latitude": 21.155072,
+    "longitude": 79.101531,
+    "risk_score": 14.12,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 25.689999999999998,
+      "accidents": 18.78,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 6.42,
+      "accidents": 4.7,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 6.42
+      },
+      {
+        "factor": "accident history",
+        "score": 4.7
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG016",
+    "location_name": "Ring Road Four Way 16",
+    "zone": "Ring Road",
+    "ward": "RIN-02",
+    "latitude": 21.124047,
+    "longitude": 79.138524,
+    "risk_score": 13.97,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 21.035000000000004,
+      "accidents": 18.84,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 5.26,
+      "accidents": 4.71,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 5.26
+      },
+      {
+        "factor": "accident history",
+        "score": 4.71
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG063",
+    "location_name": "North Signalized 63",
+    "zone": "North",
+    "ward": "NOR-07",
+    "latitude": 21.177834,
+    "longitude": 79.079691,
+    "risk_score": 13.79,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 17.525,
+      "accidents": 17.64,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.38,
+      "accidents": 4.41,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.41
+      },
+      {
+        "factor": "high congestion",
+        "score": 4.38
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG048",
+    "location_name": "MIDC Belt Merge Ramp 48",
+    "zone": "MIDC Belt",
+    "ward": "MID-06",
+    "latitude": 21.095861,
+    "longitude": 79.147076,
+    "risk_score": 13.64,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.490000000000002,
+      "accidents": 18.060000000000002,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.62,
+      "accidents": 4.52,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.62
+      },
+      {
+        "factor": "accident history",
+        "score": 4.52
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG046",
+    "location_name": "Central Roundabout 46",
+    "zone": "Central",
+    "ward": "CEN-04",
+    "latitude": 21.131924,
+    "longitude": 79.084087,
+    "risk_score": 13.47,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 23.515,
+      "accidents": 18.36,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 5.88,
+      "accidents": 4.59,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 5.88
+      },
+      {
+        "factor": "accident history",
+        "score": 4.59
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 133.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG065",
+    "location_name": "Northeast Signalized 65",
+    "zone": "Northeast",
+    "ward": "NOR-09",
+    "latitude": 21.17811,
+    "longitude": 79.132745,
+    "risk_score": 13.47,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 19.915,
+      "accidents": 17.94,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.98,
+      "accidents": 4.49,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.98
+      },
+      {
+        "factor": "accident history",
+        "score": 4.49
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG056",
+    "location_name": "Airport Belt Merge Ramp 56",
+    "zone": "Airport Belt",
+    "ward": "AIR-14",
+    "latitude": 21.08288,
+    "longitude": 79.045846,
+    "risk_score": 13.29,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 12.15,
+      "accidents": 16.98,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 66.7,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.04,
+      "accidents": 4.25,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 2.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.25
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.04
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 33.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG039",
+    "location_name": "West Merge Ramp 39",
+    "zone": "West",
+    "ward": "WES-11",
+    "latitude": 21.160142,
+    "longitude": 79.050427,
+    "risk_score": 13.27,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 11.41,
+      "accidents": 17.7,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 100,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 2.85,
+      "accidents": 4.42,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 3.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.42
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      },
+      {
+        "factor": "police coverage deficit",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 0.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG035",
+    "location_name": "West Pedestrian Crossing 35",
+    "zone": "West",
+    "ward": "WES-07",
+    "latitude": 21.139252,
+    "longitude": 79.065163,
+    "risk_score": 13.2,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 19.240000000000002,
+      "accidents": 17.58,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.81,
+      "accidents": 4.39,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.81
+      },
+      {
+        "factor": "accident history",
+        "score": 4.39
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG081",
+    "location_name": "North Four Way 81",
+    "zone": "North",
+    "ward": "NOR-11",
+    "latitude": 21.178154,
+    "longitude": 79.105298,
+    "risk_score": 13.09,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 16.27,
+      "accidents": 18.060000000000002,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 50.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.07,
+      "accidents": 4.52,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.5,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.52
+      },
+      {
+        "factor": "high congestion",
+        "score": 4.07
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 50.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG067",
+    "location_name": "Northeast T Junction 67",
+    "zone": "Northeast",
+    "ward": "NOR-11",
+    "latitude": 21.183053,
+    "longitude": 79.115931,
+    "risk_score": 12.83,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 14.124999999999998,
+      "accidents": 17.22,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.53,
+      "accidents": 4.3,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.3
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.53
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG089",
+    "location_name": "South Merge Ramp 89",
+    "zone": "South",
+    "ward": "SOU-05",
+    "latitude": 21.118048,
+    "longitude": 79.061101,
+    "risk_score": 12.75,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 16.589999999999996,
+      "accidents": 18.419999999999998,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.15,
+      "accidents": 4.6,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.6
+      },
+      {
+        "factor": "high congestion",
+        "score": 4.15
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG015",
+    "location_name": "MIDC Belt Signalized 15",
+    "zone": "MIDC Belt",
+    "ward": "MID-01",
+    "latitude": 21.093261,
+    "longitude": 79.135477,
+    "risk_score": 12.71,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 16.724999999999998,
+      "accidents": 18.119999999999997,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.18,
+      "accidents": 4.53,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.53
+      },
+      {
+        "factor": "high congestion",
+        "score": 4.18
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG028",
+    "location_name": "East T Junction 28",
+    "zone": "East",
+    "ward": "EAS-14",
+    "latitude": 21.139338,
+    "longitude": 79.086951,
+    "risk_score": 12.65,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 20.09,
+      "accidents": 18.54,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 5.02,
+      "accidents": 4.63,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 5.02
+      },
+      {
+        "factor": "accident history",
+        "score": 4.63
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG020",
+    "location_name": "Ring Road Roundabout 20",
+    "zone": "Ring Road",
+    "ward": "RIN-06",
+    "latitude": 21.117075,
+    "longitude": 79.144199,
+    "risk_score": 12.51,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 12.75,
+      "accidents": 17.28,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.19,
+      "accidents": 4.32,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.32
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.19
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG010",
+    "location_name": "Airport Belt Four Way 10",
+    "zone": "Airport Belt",
+    "ward": "AIR-10",
+    "latitude": 21.078093,
+    "longitude": 79.038909,
+    "risk_score": 12.27,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.96,
+      "accidents": 18.119999999999997,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.74,
+      "accidents": 4.53,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.74
+      },
+      {
+        "factor": "accident history",
+        "score": 4.53
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 133.3,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG041",
+    "location_name": "Ring Road Merge Ramp 41",
+    "zone": "Ring Road",
+    "ward": "RIN-13",
+    "latitude": 21.147246,
+    "longitude": 79.144605,
+    "risk_score": 12.17,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 14.815,
+      "accidents": 17.88,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.7,
+      "accidents": 4.47,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.47
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.7
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG080",
+    "location_name": "Northwest Merge Ramp 80",
+    "zone": "Northwest",
+    "ward": "NOR-10",
+    "latitude": 21.156806,
+    "longitude": 79.044913,
+    "risk_score": 12.16,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 15.605,
+      "accidents": 13.04,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.9,
+      "accidents": 3.26,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 3.9
+      },
+      {
+        "factor": "accident history",
+        "score": 3.26
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG061",
+    "location_name": "Northeast Roundabout 61",
+    "zone": "Northeast",
+    "ward": "NOR-05",
+    "latitude": 21.153619,
+    "longitude": 79.160883,
+    "risk_score": 12.09,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.355,
+      "accidents": 18.0,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.59,
+      "accidents": 4.5,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.59
+      },
+      {
+        "factor": "accident history",
+        "score": 4.5
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG086",
+    "location_name": "North Pedestrian Crossing 86",
+    "zone": "North",
+    "ward": "NOR-02",
+    "latitude": 21.168707,
+    "longitude": 79.10628,
+    "risk_score": 11.99,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 14.33,
+      "accidents": 17.64,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 33.3,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.58,
+      "accidents": 4.41,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 1.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.41
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.58
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 66.7,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG087",
+    "location_name": "East Pedestrian Crossing 87",
+    "zone": "East",
+    "ward": "EAS-03",
+    "latitude": 21.14705,
+    "longitude": 79.097615,
+    "risk_score": 11.97,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.235,
+      "accidents": 17.64,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.56,
+      "accidents": 4.41,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.56
+      },
+      {
+        "factor": "accident history",
+        "score": 4.41
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG062",
+    "location_name": "West Pedestrian Crossing 62",
+    "zone": "West",
+    "ward": "WES-06",
+    "latitude": 21.157043,
+    "longitude": 79.065271,
+    "risk_score": 11.95,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 18.175,
+      "accidents": 17.64,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.54,
+      "accidents": 4.41,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.54
+      },
+      {
+        "factor": "accident history",
+        "score": 4.41
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG013",
+    "location_name": "East Roundabout 13",
+    "zone": "East",
+    "ward": "EAS-13",
+    "latitude": 21.127174,
+    "longitude": 79.102706,
+    "risk_score": 11.82,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 17.75,
+      "accidents": 17.52,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 4.44,
+      "accidents": 4.38,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "high congestion",
+        "score": 4.44
+      },
+      {
+        "factor": "accident history",
+        "score": 4.38
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG068",
+    "location_name": "South Roundabout 68",
+    "zone": "South",
+    "ward": "SOU-12",
+    "latitude": 21.107267,
+    "longitude": 79.078083,
+    "risk_score": 11.48,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 13.285,
+      "accidents": 17.64,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 25.0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.32,
+      "accidents": 4.41,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.75,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.41
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.32
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 75.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG049",
+    "location_name": "Northeast Signalized 49",
+    "zone": "Northeast",
+    "ward": "NOR-07",
+    "latitude": 21.174366,
+    "longitude": 79.135583,
+    "risk_score": 11.16,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 11.64,
+      "accidents": 16.98,
+      "incidents": 0,
+      "violations": 10.0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 2.91,
+      "accidents": 4.25,
+      "incidents": 0.0,
+      "violations": 1.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.25
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      },
+      {
+        "factor": "high congestion",
+        "score": 2.91
+      }
+    ],
+    "police_coverage_pct": 150.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG033",
+    "location_name": "MIDC Belt Roundabout 33",
+    "zone": "MIDC Belt",
+    "ward": "MID-05",
+    "latitude": 21.11464,
+    "longitude": 79.13103,
+    "risk_score": 11.05,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 10.675,
+      "accidents": 21.52,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 2.67,
+      "accidents": 5.38,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 5.38
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      },
+      {
+        "factor": "high congestion",
+        "score": 2.67
+      }
+    ],
+    "police_coverage_pct": 150.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG018",
+    "location_name": "Northeast Four Way 18",
+    "zone": "Northeast",
+    "ward": "NOR-04",
+    "latitude": 21.168586,
+    "longitude": 79.124425,
+    "risk_score": 11.02,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 14.559999999999999,
+      "accidents": 17.52,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.64,
+      "accidents": 4.38,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.38
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.64
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG053",
+    "location_name": "East Pedestrian Crossing 53",
+    "zone": "East",
+    "ward": "EAS-11",
+    "latitude": 21.130971,
+    "longitude": 79.110207,
+    "risk_score": 11.01,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 14.635000000000002,
+      "accidents": 17.4,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.66,
+      "accidents": 4.35,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.35
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.66
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 150.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG006",
+    "location_name": "North Merge Ramp 06",
+    "zone": "North",
+    "ward": "NOR-06",
+    "latitude": 21.161135,
+    "longitude": 79.086043,
+    "risk_score": 10.7,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 13.319999999999999,
+      "accidents": 17.46,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.33,
+      "accidents": 4.37,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.37
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.33
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG090",
+    "location_name": "Northeast Signalized 90",
+    "zone": "Northeast",
+    "ward": "NOR-06",
+    "latitude": 21.166543,
+    "longitude": 79.133746,
+    "risk_score": 10.7,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 13.25,
+      "accidents": 17.58,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.31,
+      "accidents": 4.39,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.39
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.31
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG042",
+    "location_name": "North Signalized 42",
+    "zone": "North",
+    "ward": "NOR-14",
+    "latitude": 21.18305,
+    "longitude": 79.087457,
+    "risk_score": 10.29,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 12.315000000000001,
+      "accidents": 16.86,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 3.08,
+      "accidents": 4.21,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.21
+      },
+      {
+        "factor": "high congestion",
+        "score": 3.08
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      }
+    ],
+    "police_coverage_pct": 100.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  },
+  {
+    "location_id": "NG084",
+    "location_name": "West T Junction 84",
+    "zone": "West",
+    "ward": "WES-14",
+    "latitude": 21.136859,
+    "longitude": 79.046205,
+    "risk_score": 10.28,
+    "risk_level": "LOW",
+    "risk_factors": {
+      "congestion": 11.735,
+      "accidents": 17.4,
+      "incidents": 0,
+      "violations": 0,
+      "obstruction": 0,
+      "weather": 60,
+      "coverage_deficit": 0,
+      "event_impact": 0
+    },
+    "risk_contributions": {
+      "congestion": 2.93,
+      "accidents": 4.35,
+      "incidents": 0.0,
+      "violations": 0.0,
+      "obstruction": 0.0,
+      "weather": 3.0,
+      "coverage_deficit": 0.0,
+      "event_impact": 0.0
+    },
+    "top_risk_factors": [
+      {
+        "factor": "accident history",
+        "score": 4.35
+      },
+      {
+        "factor": "adverse weather",
+        "score": 3.0
+      },
+      {
+        "factor": "high congestion",
+        "score": 2.93
+      }
+    ],
+    "police_coverage_pct": 150.0,
+    "recommendation": "NORMAL MONITORING",
+    "latest_timestamp": "2025-12-31T23:00"
+  }
+]

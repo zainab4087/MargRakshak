@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+traffic_data.csv
+traffic_data.csv
+AUTH_CREDENTIALS.md
+src/data/staffCredentials.ts
